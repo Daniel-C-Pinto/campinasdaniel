@@ -1,0 +1,613 @@
+@media screen and (max-width: 600px) {
+    html {
+        width: 100%;
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .cabecalho {
+        width: fit-content;
+        position: fixed;
+        z-index: 1000;
+        top: 0.5rem;
+        right: 0;
+        display: flex;
+        justify-content: center;
+        height: 1.5rem;
+        border-radius: 1rem;
+        padding: 1rem;
+    }
+
+    .cabecalho img {
+        display: none;
+    }
+
+    .navbar a {
+        font-size: 0.8rem;
+    }
+
+    #Inicio {
+        height: 100vh;
+        margin-top: -2rem;
+        text-align: center;
+    }
+
+    #Inicio h1 {
+        font-size: 4.5rem;
+    }
+
+    #Inicio h2 {
+        font-size: 2.5rem;
+        margin-bottom: 1rem;
+    }
+
+    #Inicio .botoes button {
+        font-size: 1rem;
+        margin-right: 0.1rem;
+        border-radius: 1.8rem;
+        padding: 0.8rem
+    }
+
+    #Inicio .botoes i {
+        font-size: 1rem;
+    }
+
+    .avaliacao h2 {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .avaliacao p {
+        font-size: 1.2rem;
+        margin-bottom: 5rem;
+    }
+
+
+    #Servicos {
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    #Servicos img {
+        height: 12cm;
+    }
+
+    #Servicos h2 {
+        font-size: 2.5rem;
+        margin-bottom: 2rem;
+    }
+
+    #Servicos p {
+        font-size: 1rem;
+        padding: 0.5rem;
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+
+    .conteudo-servicos-itens1 {
+        display: flex;
+        justify-content: center;
+    }
+
+    .conteudo-servicos-itens1 ul {
+        display: flex;
+        flex-direction: column;
+        width: fit-content;
+    }
+
+    .conteudo-servicos-itens1 ul li {
+        font-size: 1.1rem;
+        padding: 0.5rem;
+    }
+
+    #Cursos {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: 100vh;
+    }
+
+    #Cursos h3 {
+        font-size: 1.5rem;
+        margin-top: 15cm;
+        margin-bottom: 1.5rem;
+    }
+
+    #Cursos h2{
+        font-size: 2rem;
+        padding: 1rem;
+    }
+
+    .conteudo-cursos {
+        display: flex;
+        flex-direction: column;
+        margin-left: 0;
+    }
+
+    .curso1 {
+        margin-bottom: 1rem;
+        mix-blend-mode: color-dodge;
+        background-color: rgb(231, 229, 229);
+    }
+
+    .curso1 p {
+        font-size: 1rem
+    }
+
+    .curso2 {
+        margin-bottom: 1rem;
+    }
+
+    .curso2 p {
+        font-size: 1rem;
+    }
+
+    .curso3 {
+        margin-bottom: 1rem;
+    }
+
+    .curso3 p {
+        font-size: 1rem;
+    }
+
+    .curso4 {
+        margin-bottom: 1rem;
+        mix-blend-mode: color-dodge;
+        background-color: rgb(231, 229, 229);
+    }
+
+    .curso4 p {
+        font-size: 1rem;   
+    }
+
+    .cursos-textos p {
+        font-size: 1rem;
+        padding: 0.5rem;
+        margin-bottom: 2rem;
+    }
+
+    .cursos-textos a {
+        padding: 1rem;
+        border-radius: 2rem;
+    }
+
+    #Projetos {
+        margin-top: 14cm;
+        height: 100vh;
+    }
+
+    #Projetos h3 {
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    #Projetos h2 {
+        font-size: 2rem;
+        padding: 1rem;
+    }
+
+    #Projetos p {
+        font-size: 1rem;
+        padding: 0.5rem;
+    }
+
+    #Projetos img {
+        height: 10rem;
+    }
+
+    #Projetos .projeto-trabalho {
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+
+    .conteudo-projetos {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1rem;
+    }
+
+    .projetos-exposicao1 a {
+        padding: 0.5rem;
+    }
+
+    .projetos-exposicao1 li {
+        margin-bottom: 0.5rem;
+    }
+
+    .projetos-exposicao2 a {
+        padding: 0.5rem;
+    }
+
+    .projetos-exposicao2 li {
+        margin-bottom: 0.5rem;
+    }
+
+    .projetos-exposicao3 a {
+        padding: 0.5rem;
+        
+    }
+
+    .projetos-exposicao3 li {
+        margin-bottom: 0.5rem;
+    }
+
+    #Sobre {
+        margin-top: 8cm;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    #Sobre img {
+        height: 12cm;
+    }
+
+    #Sobre h2 {
+        font-size: 2rem;
+        margin-bottom: 2rem;
+    }
+
+    #Sobre p {
+        font-size: 1rem;
+    }
+
+    #Sobre i {
+        font-size: 2rem;
+        margin-bottom: 2rem;
+    }
+
+    .conteudo-sobre-informacao {
+        margin-top: 0;
+        margin-left: 0;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    #Sobre .conteudo-sobre-informacao h3 {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .conteudo-sobre-informacao p {
+        margin-left: 0;
+        font-size: 1rem;
+        padding: 1rem;
+    }
+}
+
+
+
+@media screen and (max-width: 320px) {
+    html {
+        width: 100%;
+        text-align: center;
+    }
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .cabecalho {
+        width: fit-content;
+        position: fixed;
+        z-index: 1000;
+        top: 0.5rem;
+        right: 0;
+        display: flex;
+        justify-content: center;
+        height: 1.5rem;
+        border-radius: 1rem;
+        padding: 1rem;
+    }
+
+    .cabecalho img {
+        display: none;
+    }
+
+    .navbar ul li:not(:last-child) {
+        margin-right: 14.5px
+    }
+
+    .cabecalho h2 {
+        display: none;
+    }
+
+    .navbar a {
+        font-size: 0.8rem;
+    }
+
+    #Inicio {
+        height: 100vh;
+        margin-top: -2rem;
+        text-align: center;
+    }
+
+    #Inicio h1 {
+        font-size: 4rem;
+    }
+
+    #Inicio h2 {
+        font-size: 2rem;
+        margin-bottom: 1rem;
+    }
+
+    #Inicio .botoes button {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+        border-radius: 1.8rem;
+        padding: 0.8rem
+    }
+
+    #Inicio .botoes i {
+        font-size: 1rem;
+    }
+
+    .avaliacao h2 {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .avaliacao p {
+        font-size: 1.2rem;
+        margin-bottom: 5rem;
+    }
+
+
+    #Servicos {
+        display: flex;
+        flex-direction: column;
+        height: 100vh;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    #Servicos img {
+        height: 10cm;
+    }
+
+    #Servicos h2 {
+        font-size: 2.5rem;
+        margin-bottom: 2rem;
+    }
+
+    #Servicos p {
+        font-size: 1rem;
+        padding: 0.5rem;
+        text-align: center;
+        margin-bottom: 2rem;
+    }
+
+    .conteudo-servicos-itens1 {
+        display: flex;
+        justify-content: center;
+    }
+
+    .conteudo-servicos-itens1 ul {
+        display: flex;
+        flex-direction: column;
+        width: fit-content;
+    }
+
+    .conteudo-servicos-itens1 ul li {
+        font-size: 1.1rem;
+        padding: 0.5rem;
+    }
+
+    #Cursos {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        height: 100vh;
+        margin-top: 3cm
+    }
+
+    #Cursos h3 {
+        font-size: 1.5rem;
+        margin-top: 15cm;
+        margin-bottom: 1.5rem;
+    }
+
+    #Cursos h2{
+        font-size: 2rem;
+        padding: 1rem;
+    }
+
+    .conteudo-cursos {
+        display: flex;
+        flex-direction: column;
+        margin-left: 0;
+    }
+
+    .curso1 {
+        margin-bottom: 1rem;
+        mix-blend-mode: color-dodge;
+        background-color: rgb(231, 229, 229);
+        padding: 1rem;
+    }
+
+    .curso1 img {
+        height: 5cm;
+    }
+
+    .curso1 p {
+        font-size: 1.2rem
+    }
+
+    .curso2 img {
+        height: 5cm;
+    }
+
+    .curso2 {
+        margin-bottom: 1rem;
+        padding: 1rem;
+    }
+
+    .curso2 p {
+        font-size: 1.2rem;
+    }
+
+    .curso3 {
+        margin-bottom: 1rem;
+        padding: 1rem;
+    }
+
+    .curso3 img {
+        height: 5cm;
+    }
+
+    .curso3 p {
+        font-size: 1.2rem;
+    }
+
+    .curso4 {
+        padding: 1rem;
+    }
+
+    .curso4 img {
+        height: 5cm;
+    }
+
+    .curso4 p {
+        font-size: 1.2rem;   
+    }
+
+    .cursos-textos p {
+        font-size: 1rem;
+        padding: 0.5rem;
+        margin-bottom: 2rem;
+    }
+
+    .cursos-textos a {
+        padding: 1rem;
+        border-radius: 2rem;
+    }
+
+    #Projetos {
+        margin-top: 17cm;
+        height: 100vh;
+    }
+
+    #Projetos h3 {
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    #Projetos h2 {
+        font-size: 2rem;
+        padding: 1rem;
+    }
+
+    #Projetos p {
+        font-size: 1rem;
+        padding: 0.5rem;
+    }
+
+    #Projetos img {
+        height: 8rem;
+    }
+
+    #Projetos .projeto-trabalho {
+        font-size: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+
+    .conteudo-projetos {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 1rem;
+        padding: 2rem;
+    }
+
+    .projetos-exposicao1 a {
+        padding: 0.2rem;
+    }
+
+    .projetos-exposicao1 li {
+        margin-bottom: 0.3rem;
+    }
+
+    .projetos-exposicao2 a {
+        padding: 0.2rem;
+    }
+
+    .projetos-exposicao2 li {
+        margin-bottom: 0.3rem;
+    }
+
+    .projetos-exposicao3 a {
+        padding: 0.2rem;
+        
+    }
+
+    .projetos-exposicao3 li {
+        margin-bottom: 0.3rem;
+    }
+
+    #Sobre {
+        margin-top: 12cm;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    #Sobre img {
+        height: 8cm;
+    }
+
+    #Sobre h2 {
+        font-size: 2rem;
+        margin-bottom: 2rem;
+    }
+
+    #Sobre p {
+        font-size: 1rem;
+    }
+
+    #Sobre i {
+        font-size: 2rem;
+        margin-bottom: 2rem;
+    }
+
+    .conteudo-sobre-informacao {
+        margin-top: 0;
+        margin-left: 0;
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+
+    #Sobre .conteudo-sobre-informacao h3 {
+        font-size: 1.5rem;
+        margin-bottom: 1rem;
+    }
+
+    .conteudo-sobre-informacao p {
+        margin-left: 0;
+        font-size: 1rem;
+        padding: 1rem;
+    }   
+}
